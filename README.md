@@ -1,58 +1,38 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Sanjayprathmanyu02/Sanjayprathmanyu02/main/banner.svg" alt="Sanjay Prathmanyu S — Engineering ideas into reality" width="100%" />
-  <br />
-  <br />
-  <strong>ENGINEERING • INNOVATION • ENTREPRENEURSHIP</strong>
-</div>
+<img src="https://raw.githubusercontent.com/Sanjayprathmanyu02/Sanjayprathmanyu02/main/banner.svg" alt="Sanjay Prathmanyu S — Engineering ideas into reality" width="100%" />
 
-## About me
+<p align="center"><strong>EMBEDDED SYSTEMS &nbsp; / &nbsp; POWER ELECTRONICS &nbsp; / &nbsp; DIGITAL FABRICATION</strong></p>
 
-Electrical and Electronics Engineering undergraduate focused on developing intelligent systems that bridge hardware and software. My interests span embedded computing, power electronics, wireless communication and real-world automation.
+I’m **Sanjay Prathmanyu S**, an Electrical and Electronics Engineering undergraduate in Tamil Nadu. I build wireless monitoring systems and run **SPM TACHYON**, where I work on 3D printing and prototyping.
 
-Currently building **SPM TACHYON**, with a vision to transform engineering ideas into practical technologies.
+## Selected work
 
-## Engineering domains
+### 01 &nbsp; [Energy monitoring over LoRa ↗](https://github.com/Sanjayprathmanyu02/lora-energy-monitoring)
 
-| Domain | Focus |
+How do you monitor several measurement points from one dashboard? Distributed ESP32 nodes send readings over LoRa to a central receiver. ThingSpeak displays the data over time, and GSM provides an alert channel.
+
+`ESP32` `C++` `LoRa` `ThingSpeak` `GSM`
+
+### 02 &nbsp; AgriSpike · Team project
+
+Our team built a field monitoring prototype with solar-powered sensor nodes. An ESP32-S3 gateway collects soil moisture, temperature and battery readings over LoRa and displays them on a local dashboard.
+
+`ESP32-S3` `LoRa` `Sensor integration`
+
+### 03 &nbsp; OMNITRIX · SPM TACHYON
+
+A 3D print costs more than the filament it uses. I built OMNITRIX to turn material weight, machine time and labour into a quote, then track the job through production, invoicing and payment. The software also compares estimated costs with actual consumption.
+
+`Next.js` `TypeScript` `PostgreSQL` `Supabase` · Private source
+
+## Engineering toolkit
+
+| Area | Tools and technologies |
 | :--- | :--- |
-| **Embedded Systems** | Microcontrollers, firmware and hardware interfacing |
-| **Power Electronics** | Circuit design, power conversion and control |
-| **Connected Systems** | IoT, LoRa and wireless communication |
-| **Hardware Engineering** | Electronic design, prototyping and fabrication |
-| **Automation** | Intelligent monitoring and control systems |
-| **Software Development** | Engineering applications and connected dashboards |
-
-## Selected projects
-
-### [Wireless Energy Monitoring](https://github.com/Sanjayprathmanyu02/Developing-an-IoT-dashboard-for-real-time-energy-monitoring-and-automation-using-LoRa-communication.)
-Real-time distributed energy monitoring and automation using ESP32, LoRa communication, sensors and a cloud dashboard.
-
-**ESP32 · LoRa · C++ · Cloud visualization**
-
-### AgriSpike — Team project
-Intelligent agricultural monitoring and automation, combining wireless sensor nodes and an ESP32-based gateway for field-level insights.
-
-**ESP32 · LoRa · IoT · Sensor integration**
-
-### OMNITRIX — SPM TACHYON
-An integrated business management platform for additive manufacturing, covering print cost estimation, quotations, orders, production, inventory and invoice generation. Proprietary project — source code is not publicly available.
-
-**Next.js · TypeScript · PostgreSQL · Supabase**
-
-## Technology stack
-
-| Area | Technologies |
-| :--- | :--- |
-| **Firmware** | C / C++, Arduino, ESP32 |
-| **Connectivity** | LoRa, NRF24L01, Wi-Fi |
-| **Design & simulation** | Proteus, SOLIDWORKS |
-| **Web & data** | Next.js, React, TypeScript, PostgreSQL, Supabase |
+| Firmware and interfaces | C, C++, Arduino, ESP32, SPI, UART, I²C |
+| Wireless communication | LoRa, nRF24L01, Wi-Fi |
+| Circuit simulation and mechanical design | Proteus, SOLIDWORKS |
+| Web applications and data | React, Next.js, TypeScript, PostgreSQL, Supabase |
 
 ---
 
-<div align="center">
-  <strong>SPM TACHYON</strong><br />
-  <sub>ACCELERATE BEYOND</sub>
-  <br /><br />
-  <em>Engineering ideas into reality.</em>
-</div>
+<p align="center"><strong>SPM TACHYON</strong><br /><sub>A C C E L E R A T E &nbsp; B E Y O N D</sub></p>
